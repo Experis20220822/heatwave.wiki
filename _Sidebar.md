@@ -1,3 +1,5 @@
+** Wiki **
+
 * [Index]
 * [Create an Account]
 * [Sign In]
