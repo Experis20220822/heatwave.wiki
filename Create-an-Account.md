@@ -1,11 +1,7 @@
-[Link to page](https://production.tiered-planet.net/heatwave/create-an-account)
-
 ### Example screenshot
 
-This is page you will land on when you navigate from the home page
+This is page you will land on after you have signed in the sign in page
 
-Accounts created will be stored on our MongoDB database and will allow you to sign in and navigate through the site. This includes some form validation to avoid accidental submissions.
+<img src="https://github.com/Experis20220822/heatwave/blob/master/public/images/logged-in.png?raw=true" height="500" alt="index screenshot"/>
 
-<img src="https://github.com/Experis20220822/heatwave/blob/master/public/images/create-an-account-page.png?raw=true" height="500" alt="index screenshot"/>
-
-<img src="https://github.com/Experis20220822/heatwave/blob/master/public/images/CAA-vali.png?raw=true" height="500" alt="index screenshot"/>
+You will now have a list of options of where you want to go on, either create an invoice, ask a question, upload receipt, live chat (not implemented yet)
