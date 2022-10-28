@@ -1,4 +1,4 @@
-** Wiki **
+**Wiki**
 
 * [Index]
 * [Create an Account]
